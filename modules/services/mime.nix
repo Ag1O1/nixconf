@@ -77,7 +77,7 @@
       };
       browser = mkOption {
         type = str;
-        default = "helium";
+        default = "glide";
         description = "Defines browser";
       };
       pdf = mkOption {
