@@ -8,7 +8,8 @@
     ...
   }: let
     cursor = config.custom.theming.cursor;
-    terminal = config.modules.services.mime.terminal;
+    inherit (config.modules.services.mime) terminal browser;
+
     mkScript = name: pkgs.writeShellScript name (builtins.readFile ./scripts/${name});
     fileNames = builtins.attrNames (builtins.readDir ./scripts);
     scripts = builtins.listToAttrs (map (name: {
@@ -111,7 +112,7 @@
           bind=SUPER+SHIFT,c,killclient
 
           bind=SUPER,s,spawn,${lib.getExe pkgs.wlr-which-key}
-          bind=SUPER,w,spawn,librewolf
+          bind=SUPER,w,spawn,${browser}
           bind=SUPER,e,spawn,${terminal} -e yazi
           bind=SUPER,a,spawn,${lib.getExe pkgs.hyprmag} -r 2500
 

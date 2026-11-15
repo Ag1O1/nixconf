@@ -33,7 +33,7 @@
     # End of copied code
 
     cursor = config.custom.theming.cursor.name;
-    terminal = config.modules.services.mime.terminal;
+    inherit (config.modules.services.mime) terminal browser;
     mkScript = name: pkgs.writeShellScript name (builtins.readFile ./scripts/${name});
     fileNames = builtins.attrNames (builtins.readDir ./scripts);
     scripts = builtins.listToAttrs (map (name: {
@@ -75,7 +75,7 @@
           layout.gap = 5;
           input = {
             focus = {
-              follows_mouse = true;
+              follows_mouse = "sloppy";
               follows_mouse_max_scroll = 0.1;
             };
             touchpad = {
@@ -133,7 +133,7 @@
             "Mod+Shift+P" = "spawn /home/amr/.config/noctalia/hooks/performance-off.sh";
             "Mod+Shift+C" = "window-close";
             "Mod+S" = "spawn ${lib.getExe pkgs.wlr-which-key}";
-            "Mod+W" = "spawn helium";
+            "Mod+W" = "spawn ${browser}";
             "Mod+E" = "spawn ${terminal} -e yazi";
             "Mod+A" = "spawn ${lib.getExe' pkgs.miru "miructl toggle"}";
             "Mod+Shift+A" = "spawn ${lib.getExe' pkgs.miru "miructl loupe"}";

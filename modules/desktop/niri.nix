@@ -8,7 +8,7 @@
     ...
   }: let
     cursor = config.custom.themes.cursor;
-    terminal = config.modules.services.mime.terminal;
+    inherit (config.modules.services.mime) terminal browser;
     mkScript = name: pkgs.writeShellScript name (builtins.readFile ./scripts/${name});
     fileNames = builtins.attrNames (builtins.readDir ./scripts);
     scripts = builtins.listToAttrs (map (name: {
@@ -295,7 +295,7 @@
           };
           "Mod+W" = _: {
             props.hotkey-overlay-title = "Open Browser";
-            content.spawn-sh = "helium";
+            content.spawn-sh = browser;
           };
           "Mod+Alt+L" = _: {
             props.hotkey-overlay-title = "Lock Screen: swaylock";
