@@ -7,8 +7,6 @@
     ...
   }: let
     cfg = config.modules.services.mime;
-    inherit (lib.options) mkOption;
-    inherit (lib.types) str;
     inherit
       (cfg)
       text

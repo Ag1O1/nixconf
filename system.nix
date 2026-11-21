@@ -4,4 +4,6 @@
   betelgeuse = import ./hosts/betelgeuse;
 
   mirzam = import ./hosts/mirzam;
+
+  nixd = import ./hosts/nixd;
 }

@@ -196,9 +196,9 @@
                 otter-nvim.enable = true;
                 servers.nixd = {
                   settings.nixd = {
-                    nixpkgs.expr = ''import (builtins.getFlake "nixpkgs") { }'';
+                    nixpkgs.expr = ''(builtins.getFlake (toString ./.)).nixosConfigurations.nixd.config.nixpkgs.pkgs'';
 
-                    options.server.expr = ''(import /home/amr/nixos/hosts/server).options'';
+                    options.finix.expr = ''(builtins.getFlake (toString ./.)).nixosConfigurations.nixd.options'';
                   };
                 };
               };
