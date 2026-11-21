@@ -15,11 +15,10 @@
     arduino-cli
     kdePackages.kdenlive
     gimp
-    #audacity
+    audacity
     resources
 
-    #rayburst
-    #equibop
+    rayburst
     btrfs-progs
     bitwarden-desktop
     godot
@@ -33,6 +32,8 @@
       noto-fonts-cjk-sans
       cascadia-code
       inter
+      pixel-code
+      roboto
       roboto-serif
       fira-code
       corefonts
@@ -42,8 +43,8 @@
     fontconfig = {
       enable = true;
       defaultFonts = {
-        monospace = ["Cascadia Code"];
-        sansSerif = ["Inter"];
+        monospace = ["Cascadia Mono NF"];
+        sansSerif = ["Cascadia Code NF"];
         serif = ["Roboto Serif"];
         emoji = ["Noto Color Emoji"];
       };

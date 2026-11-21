@@ -3,6 +3,7 @@
   module = {
     pkgs,
     lib,
+    fm,
     config,
     ...
   }: let
@@ -14,6 +15,7 @@
       cp -a ${pkgs.bibata-cursors}/share/icons/Bibata-Modern-Ice $out/share/icons/
     '';
   in {
+    imports = [fm.dconf];
     options.custom.theming = {
       cursor = mkOption {
         type = submodule {
@@ -42,13 +44,13 @@
           options = {
             name = mkOption {
               type = str;
-              default = "Papirus-Dark";
-              description = "Defines cursor name";
+              default = "Gruvbox-Plus-Dark";
+              description = "Defines icon theme name";
             };
             package = mkOption {
               type = package;
-              default = pkgs.papirus-icon-theme.override {color = "yellow";};
-              description = "Defines cursor package";
+              default = pkgs.gruvbox-plus-icons;
+              description = "Defines icon package";
             };
           };
         };
@@ -65,13 +67,17 @@
         pkgs.xsettingsd
         pkgs.xrdb
       ];
+
       xdg.sounds.enable = true;
       xdg.icons.enable = true;
+      programs.dconf.enable = true;
+
       environment.variables = {
         GTK_THEME = "adw-gtk3";
+        GSETTINGS_SCHEMA_DIR = pkgs.gsettings-desktop-schemas;
         QT_QPA_PLATFORMTHEME = "qt5ct";
         XCURSOR_THEME = cfg.cursor.name;
-        XCURSOR_size = toString cfg.cursor.size;
+        XCURSOR_SIZE = toString cfg.cursor.size;
       };
     };
   };
