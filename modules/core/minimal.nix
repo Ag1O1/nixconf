@@ -1,6 +1,8 @@
 {
   tags = ["core"];
   module = {
+    inputs,
+    system,
     pkgs,
     fm,
     cm,
@@ -31,9 +33,9 @@
     };
 
     environment.systemPackages = with pkgs; [
+      inputs.tack.packages.${system}.default
       microfetch
       btop
-      tack
       git
       curl
       jq

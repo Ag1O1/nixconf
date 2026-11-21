@@ -53,23 +53,6 @@
           };
         };
       };
-
-      fonts = mkOption {
-        type = submodule {
-          options = {
-            code = mkOption {
-              type = str;
-              default = "JetBrainsMono Nerd Font";
-              description = "Defines the code font";
-            };
-            sansSerif = mkOption {
-              type = str;
-              default = "Roboto";
-              description = "Defines the sansSerif font";
-            };
-          };
-        };
-      };
     };
     config = {
       environment.systemPackages = [
