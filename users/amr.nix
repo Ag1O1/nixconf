@@ -45,6 +45,7 @@ in {
       ];
     };
   };
+  hjem.clobberByDefault = true;
   hj = {
     enable = true;
   };
