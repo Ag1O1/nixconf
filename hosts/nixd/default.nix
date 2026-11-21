@@ -3,14 +3,14 @@ let
   inputs = import ../../.tack;
 in
   mkSystem {
-    tags = ["core"];
     system = "x86_64-linux";
 
     extraModules =
       [
-        ../../users/amr.nix
+        ({fm, ...}: {
+          imports = [fm.getty];
+          services.getty.enable = true;
+        })
       ]
-      ++ builtins.attrValues (
-        removeAttrs inputs.finix.nixosModules ["default"]
-      );
+      ++ builtins.attrValues inputs.finix.nixosModules;
   }
