@@ -21,6 +21,10 @@
     };
   };
 
+  finit.tmpfiles.rules = lib.mkAfter [
+    "d /tmp 1777 root root -"
+  ];
+
   # Fix for laptop backlight
   # Source: @RPochyly4 in https://gitlab.com/asus-linux/asusctl/-/work_items/682
   finit.tasks.asus-keyboard-ec-mode = {
