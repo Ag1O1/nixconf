@@ -112,7 +112,7 @@
       };
       file-manager = mkOption {
         type = str;
-        default = "nemo";
+        default = "luciole";
         description = "Defines file manager";
       };
       torrent = mkOption {

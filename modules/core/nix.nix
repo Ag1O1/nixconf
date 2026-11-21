@@ -13,8 +13,8 @@
       enable = true;
 
       settings = {
-        substituters = ["https://finix.cachix.org" "https://cache.lantian.pub/lantian"];
-        trusted-public-keys = ["finix.cachix.org-1:0ejikHDeCp0UErsduUUHcg9IJczY2/h2e5132Z/As/c=" "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="];
+        substituters = ["https://finix.cachix.org" "https://cache.lantian.pub/lantian" "https://cache.manic.systems"];
+        trusted-public-keys = ["finix.cachix.org-1:0ejikHDeCp0UErsduUUHcg9IJczY2/h2e5132Z/As/c=" "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=" "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="];
         auto-optimise-store = true;
         cores = 4;
         max-jobs = 2;

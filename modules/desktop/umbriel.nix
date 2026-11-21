@@ -60,8 +60,9 @@
       xdg.config.files."xdg-desktop-portal/umbriel-portals.conf".text = ''
         [preferred]
         default=umbriel;gtk
+        org.freedesktop.impl.portal.FileChooser=luciole;gtk
       '';
-      xdg.config.files."umbriel/config.toml".type = "copy";
+      #xdg.config.files."umbriel/config.toml".type = "copy";
       programs.umbriel = {
         enable = true;
         settings = {
@@ -69,7 +70,7 @@
           general = {
             attach_modal_dialogs = false;
             show_cheatsheet = false;
-            autostart = ["noctalia -d" "pipewire" "pipewire-pulse" "sleep 2 && wireplumber" "${lib.getExe' pkgs.miru "miru-daemon"}"];
+            autostart = ["noctalia -d" "pipewire" "pipewire-pulse" "sleep 8 && wireplumber" "${lib.getExe' pkgs.miru "miru-daemon"}"];
           };
 
           layout.gap = 5;
@@ -134,7 +135,7 @@
             "Mod+Shift+C" = "window-close";
             "Mod+S" = "spawn ${lib.getExe pkgs.wlr-which-key}";
             "Mod+W" = "spawn ${browser}";
-            "Mod+E" = "spawn ${terminal} -e yazi";
+            "Mod+E" = "spawn luciole";
             "Mod+A" = "spawn ${lib.getExe' pkgs.miru "miructl toggle"}";
             "Mod+Shift+A" = "spawn ${lib.getExe' pkgs.miru "miructl loupe"}";
             "Mod+T" = "spawn ${terminal} -e ${scripts.todo}";
@@ -199,6 +200,9 @@
             "Mod+l" = "window-focus-right";
             "Mod+k" = "workspace-previous";
             "Mod+j" = "workspace-next";
+
+            "Mod+Alt+WheelUp" = "workspace-previous";
+            "Mod+Alt+WheelDown" = "workspace-next";
 
             "Mod+Ctrl+1" = "workspace-set-layout scrolling";
             "Mod+Ctrl+2" = "workspace-set-layout dwindle";

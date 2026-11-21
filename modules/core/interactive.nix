@@ -2,6 +2,7 @@
   tags = ["graphical"];
   module = {
     pkgs,
+    inputs,
     config,
     fm,
     ...
@@ -12,11 +13,12 @@
       fm.sessiond-uaccess
       fm.zzz
       fm.brightnessctl
+      inputs.luciole.nixosModules.default
     ];
 
     services = {
       seatd.enable = true;
-      gardendevd.enable = true;
+      keventd.enable = true;
       sessiond.enable = true;
       sessiond-uaccess.enable = true;
       sessiond-power.enable = true;
@@ -24,13 +26,14 @@
       polkit.enable = true;
     };
     programs = {
-      #gnome-keyring.enable = true;
       brightnessctl.enable = true;
+      luciole.enable = true; # File manager
     };
     # Basic graphical apps for desktop envionments
     hj.packages = with pkgs; [
       zathura #PDF viewer
       qimgv #Image viewer
+
       mpv #Video player
       file-roller #Zip
       unrar
