@@ -1,5 +1,5 @@
 {
-  tags = ["core"];
+  tags = ["options"];
   module = {lib, ...}: let
     inherit (lib.options) mkOption;
     inherit (lib.types) listOf anything;
