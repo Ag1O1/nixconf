@@ -8,7 +8,7 @@
     lib,
     ...
   }: {
-    imports = [cm.nix-ld cm.nh fm.nix-daemon];
+    imports = [cm.nix-ld fm.nh fm.nix-daemon];
     services.nix-daemon = {
       enable = true;
 
@@ -48,7 +48,7 @@
       nh = {
         enable = true;
         clean.enable = true;
-        clean.extraArgs = "--keep-since 4d --keep 3";
+        clean.extraArgs = ["--keep-since 4d --keep 3"];
       };
     };
     environment.variables = {
