@@ -14,6 +14,7 @@
     "nixpkgs-stable": "github:NixOS/nixpkgs/nixos-26.05",
     "noctalia": "github:noctalia-dev/noctalia-shell",
     "nvf": "github:notashelf/nvf",
+    "physics-helper": "github:movdy2/Physics_Optical_Assistant",
     "preservation": "github:nix-community/preservation",
     "umbriel": "git+https://github.com/noctalia-dev/umbriel",
     "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules",
@@ -147,6 +148,15 @@
     "rev": "f6a21f9c22e9ddf9cf88f9faf31d82985058ba14",
     "narHash": "sha256-iZtLZ2bh2F1dvxiYYQNhXZTy7c2Lw9DpkD+Laq/pcog=",
     "lastModified": 1794941510,
+    "public": true
+  },
+  "physics-helper": {
+    "type": "github",
+    "owner": "movdy2",
+    "repo": "Physics_Optical_Assistant",
+    "rev": "08ed24cb8be936c4041c20b0b6905d536e8ad13d",
+    "narHash": "sha256-jvJmdwfFiukYIdykv+zPUytzboVCwiZlOP3cWcTeaVQ=",
+    "lastModified": 1795552766,
     "public": true
   },
   "preservation": {

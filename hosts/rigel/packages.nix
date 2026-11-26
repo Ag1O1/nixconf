@@ -1,10 +1,14 @@
 {
   pkgs,
   inputs,
+  system,
   ...
 }: {
   hj.packages = with pkgs; [
-    inputs.cressida.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.cressida.packages.${system}.default
+    inputs.physics-helper.packages.${system}.default
+
+    beekeeper-studio
     libreoffice
     open-scq30
     aseprite
