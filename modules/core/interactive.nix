@@ -8,7 +8,6 @@
     ...
   }: {
     imports = [
-      #fm.gnome-keyring
       fm.polkit
       fm.sessiond-uaccess
       fm.zzz
