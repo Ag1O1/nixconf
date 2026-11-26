@@ -6,7 +6,7 @@
 }: {
   hj.packages = with pkgs; [
     inputs.cressida.packages.${system}.default
-    inputs.physics-helper.packages.${system}.default
+    #inputs.physics-helper.packages.${system}.default
 
     beekeeper-studio
     libreoffice
