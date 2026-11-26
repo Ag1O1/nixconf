@@ -88,3 +88,4 @@ dir = "packages/nix"
 
 [inputs.physics-helper]
 url = "github:movdy2/Physics_Optical_Assistant"
+dir = "packaging/nix"

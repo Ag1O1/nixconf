@@ -14,7 +14,7 @@
     "nixpkgs-stable": "github:NixOS/nixpkgs/nixos-26.05",
     "noctalia": "github:noctalia-dev/noctalia-shell",
     "nvf": "github:notashelf/nvf",
-    "physics-helper": "github:movdy2/Physics_Optical_Assistant",
+    "physics-helper": "github:movdy2/Physics_Optical_Assistant?dir=packaging/nix",
     "preservation": "github:nix-community/preservation",
     "umbriel": "git+https://github.com/noctalia-dev/umbriel",
     "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules",
