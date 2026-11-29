@@ -265,6 +265,7 @@
                 lua.enable = true;
                 zig.enable = true;
                 python.enable = true;
+                python.lsp.servers = ["ty"];
                 typst.enable = true;
                 rust = {
                   enable = true;
