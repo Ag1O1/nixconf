@@ -48,6 +48,9 @@ url = "github:nix-community/disko"
 [inputs.nixos-anywhere]
 url = "github:nix-community/nixos-anywhere"
 
+[inputs.sops-nix]
+url = "github:FixeQD/sops-nix?ref=feat/non-systemd-activation"
+
 [inputs.hjem]
 url = "github:feel-co/hjem"
 
@@ -70,8 +73,7 @@ url = "github:Ly-sec/Cressida"
 url = "github:noctalia-dev/luciole"
 
 [inputs.nix-cachyos-kernel]
-url    = "github:xddxdd/nix-cachyos-kernel"
-frozen = "c9620070e884d55c5b5566e3fd46611ee24c4d3b"
+url = "github:xddxdd/nix-cachyos-kernel"
 
 [inputs.wrapper-modules]
 url = "github:BirdeeHub/nix-wrapper-modules"
@@ -87,5 +89,5 @@ url = "github:SteamClientHomebrew/Millennium"
 dir = "packages/nix"
 
 [inputs.physics-helper]
-url = "github:movdy2/Physics_Optical_Assistant"
+url = "github:movdy2/Physics_Optical_Assistant?rev=cbb30b9a03234be9952cb372e327fa55927725f7"
 dir = "packaging/nix"
