@@ -33,6 +33,7 @@ unintuitive names like laptop1,laptop2,etc
 | .tack/pins.toml | Tack pins as a replacement for flakes |
 | hosts/ | Contains host specifics |
 | users/ | Contains user configuration |
+| secrest/ | Secrets managed by sops |
 | lib/mkSystem | Function for creating systems, similar to a usual flake.nix |
 | modules/ | Main modules |
 | -> core/ | Core modules, needed in most systems |
