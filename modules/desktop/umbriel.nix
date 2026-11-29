@@ -70,7 +70,7 @@
           general = {
             attach_modal_dialogs = false;
             show_cheatsheet = false;
-            autostart = ["noctalia -d" "pipewire" "pipewire-pulse" "sleep 8 && wireplumber" "${lib.getExe' pkgs.miru "miru-daemon"}"];
+            autostart = ["noctalia -d" "pipewire" "pipewire-pulse" "sleep 2 && wireplumber" "${lib.getExe' pkgs.miru "miru-daemon"}"];
           };
 
           layout.gap = 5;

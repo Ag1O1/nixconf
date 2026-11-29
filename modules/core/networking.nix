@@ -5,15 +5,16 @@
     pkgs,
     ...
   }: {
-    imports = [fm.iwd fm.dhcpcd fm.nftables];
+    imports = [fm.networkmanager fm.nftables];
 
     services = {
-      iwd.enable = true;
-      dhcpcd.enable = true;
+      #iwd.enable = true;
+      #dhcpcd.enable = true;
+      networkmanager.enable = true;
     };
     environment.systemPackages = [
       pkgs.iproute2
-      pkgs.openresolv
+      #pkgs.openresolv
     ];
 
     providers.firewall.backend = "nftables";
