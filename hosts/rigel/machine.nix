@@ -1,5 +1,6 @@
 {
   lib,
+  config,
   pkgs,
   ...
 }: {
@@ -32,6 +33,10 @@
       ";
   };
 
-  users.users.root.password = "$y$j9T$6xDOxYv1styslfWtv5Dgd.$JVn13FwJ/NyGGJ/urZB0SaeJG7ok3Ul9HcSKxzZVIA8";
+  users = {
+    #mutableUsers = false;
+    users.root.passwordFile = config.sops.secrets.rigel_pass.path;
+  };
+
   networking.hostName = "rigel";
 }
