@@ -3,7 +3,8 @@
   lib,
   ...
 }: {
-  boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-zen4;
+  boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-zen4;
+  #boot.kernelPackages = pkgs.linuxPackages_latest;
   boot.kernelPatches = [
     # NOTE: This configuration was partly made using claude AI.
     # It would take too much time to configure every single option one by one manually.
@@ -20,6 +21,10 @@
         # ── Scheduler & Performance ───────────────────────────────────────────
         SCHED_CLASS_EXT = yes;
         PREEMPT_DYNAMIC = yes;
+
+        HZ_1000 = yes;
+        NO_HZ_IDLE = yes;
+        NO_HZ_FULL = no;
 
         # ─── AMD Power & Frequency ─────────────────────────────────────────────
         X86_AMD_PSTATE = yes;

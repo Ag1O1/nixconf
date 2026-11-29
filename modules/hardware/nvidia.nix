@@ -18,7 +18,7 @@
           base = config.boot.kernelPackages.nvidiaPackages.bleeding_edge;
           patch = pkgs.fetchpatch {
             url = "https://github.com/NVIDIA/open-gpu-kernel-modules/pull/1512.patch";
-            hash = "sha256-PyH+JCmKk1u0BN1m7Sq1OBFjozILEtBPZCpLPTyDa3c=";
+            hash = "sha256-rjexy5jKuzG3EUPcWEtYJJxWx3iiAg8R3H602Fu0tlo=";
           };
         in
           mkDefault (base
