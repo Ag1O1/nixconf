@@ -192,10 +192,10 @@
             "Mod+Shift+8" = "window-move-to-workspace 8";
             "Mod+Shift+9" = "window-move-to-workspace 9";
 
-            "Mod+Z" = "window-focus-left";
-            "Mod+X" = "window-focus-right";
-            "Mod+D" = "workspace-previous";
-            "Mod+C" = "workspace-next";
+            "Mod+D" = "window-focus-up";
+            "Mod+C" = "window-focus-down";
+            "Mod+Z" = "workspace-previous";
+            "Mod+X" = "workspace-next";
             "Mod+h" = "window-focus-left";
             "Mod+l" = "window-focus-right";
             "Mod+k" = "workspace-previous";
@@ -247,6 +247,12 @@
               block_capture = true;
             }
             {
+              match.is_alone = true;
+              default_maximize_to_edges = true;
+              border_width = 0;
+              outer_border_width = 0;
+            }
+            {
               # TODO test: what if we do both is_cast_target and block capture?
               match.title = "^Save File$";
               default_floating = true;
@@ -276,7 +282,13 @@
           };
 
           ### Outputs ###
-          output = config.custom.machine.displays;
+          output = lib.mapAttrs (_: display:
+            display
+            // {
+              workspace_axis = "horizontal";
+            })
+          config.custom.machine.displays;
+
           drm = {
             ignored_pci_addresses = config.custom.machine.drm_ignored_pci_addresses;
           };
