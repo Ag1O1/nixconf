@@ -20,7 +20,6 @@
     audacity
     resources
     onlyoffice-desktopeditors
-    motrix-next
 
     dolphin-emu
     proton-vpn
