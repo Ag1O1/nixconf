@@ -49,7 +49,7 @@ url = "github:nix-community/disko"
 url = "github:nix-community/nixos-anywhere"
 
 [inputs.sops-nix]
-url = "github:FixeQD/sops-nix?ref=feat/non-systemd-activation"
+url = "github:Mic92/sops-nix"
 
 [inputs.hjem]
 url = "github:feel-co/hjem"
