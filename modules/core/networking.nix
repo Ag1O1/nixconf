@@ -5,7 +5,7 @@
     pkgs,
     ...
   }: {
-    imports = [fm.networkmanager fm.nftables];
+    imports = [fm.networkmanager fm.nftables fm.dhcpcd];
 
     services = {
       #iwd.enable = true;

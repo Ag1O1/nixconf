@@ -9,7 +9,11 @@ in
       [
         ({fm, ...}: {
           imports = [fm.getty];
-          services.getty.enable = true;
+          services.getty.enable = false;
+          services.getty.ttys = [
+            "tty8"
+            "tty9"
+          ];
         })
       ]
       ++ builtins.attrValues inputs.finix.nixosModules;

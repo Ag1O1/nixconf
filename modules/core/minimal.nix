@@ -19,7 +19,7 @@
     finit.runlevel = 3;
     services = {
       sysklogd.enable = true;
-      getty.enable = true;
+      getty.enable = false;
       dbus.enable = true;
       fcron.enable = true;
     };

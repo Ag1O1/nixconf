@@ -12,8 +12,10 @@
       fm.sessiond-uaccess
       fm.zzz
       fm.brightnessctl
+      fm.sinit
       inputs.luciole.nixosModules.default
     ];
+    providers.services.backend = "finit";
 
     services = {
       seatd.enable = true;

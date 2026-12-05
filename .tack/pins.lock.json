@@ -3,7 +3,7 @@
     "community-modules": "github:finix-community/community-modules",
     "cressida": "github:Ly-sec/Cressida",
     "disko": "github:nix-community/disko",
-    "finix": "github:finix-community/finix",
+    "finix": "path:/home/amr/Projects/Personal/ginix",
     "glide": "github:glide-browser/glide.nix",
     "helium-flake": "github:oxcl/nix-flake-helium-browser",
     "hjem": "github:feel-co/hjem",
@@ -52,6 +52,10 @@
   "finix": {
     "type": "path",
     "path": "/home/amr/Projects/Personal/ginix",
+    "lastModified": 1796462911,
+    "mtimeNanos": 1796462911410963123,
+    "treeSize": 10943778,
+    "treeEntries": 936
   },
   "glide": {
     "type": "github",
@@ -66,9 +70,9 @@
     "type": "github",
     "owner": "oxcl",
     "repo": "nix-flake-helium-browser",
-    "rev": "5ffc9e7498b8d893fa33122bb994249a723e788b",
-    "narHash": "sha256-cAJyi5Bzj0NmeG0Li2VvLFcAsM0Wf7VBHjCX+kj/nvY=",
-    "lastModified": 1795631174,
+    "rev": "e78a6de9e4c918b1b6d1bf0692f49f19e2729b1b",
+    "narHash": "sha256-1t9mbb3lMkGY/NDqRvlHsiybCpK2TKoWRNhRYbfF9io=",
+    "lastModified": 1795716490,
     "public": true
   },
   "hjem": {

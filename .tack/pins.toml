@@ -34,7 +34,8 @@ url = "github:NixOS/nixpkgs/nixos-26.05"
 url = "github:manic-systems/tack"
 
 [inputs.finix]
-url = "github:finix-community/finix"
+#url = "github:finix-community/finix"
+url = "path:/home/amr/Projects/Personal/ginix"
 
 [inputs.community-modules]
 url = "github:finix-community/community-modules"

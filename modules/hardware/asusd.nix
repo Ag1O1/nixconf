@@ -11,10 +11,12 @@
       package
     ];
     services.dbus.packages = [package];
-    finit.services.asusd = {
+    providers.services.units.asusd = {
       description = "asusd";
-      runlevels = "2345";
-      command = "${lib.getExe' package "asusd"}";
+
+      type.service = {
+        command = "${lib.getExe' package "asusd"}";
+      };
     };
     custom.persist = {
       files = [

@@ -20,6 +20,7 @@
       nvidiaBusId = "PCI:1:0:0";
     };
   };
+  finit.run."udevadm@5".command = lib.mkForce "${pkgs.coreutils}/bin/true";
 
   finit.tmpfiles.rules = lib.mkAfter [
     "d /tmp 1777 root root -"
@@ -52,6 +53,7 @@
 
   boot = {
     initrd = {
+      #enable = false;
       availableKernelModules =
         lib.mkForce [
         ];

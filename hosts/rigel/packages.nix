@@ -8,13 +8,13 @@
     inputs.cressida.packages.${system}.default
     inputs.physics-helper.packages.${system}.default
 
-    open-webui
+    #open-webui
     proton-vpn
 
     beekeeper-studio
     libreoffice
     open-scq30
-    aseprite
+    #aseprite
     wlr-randr
     piper
     comma
